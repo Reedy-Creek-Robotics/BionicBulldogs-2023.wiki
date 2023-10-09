@@ -1,4 +1,4 @@
-## Goals for dealing with Robot Config
+## Goals
 1. Single place to have all the config strings
 2. Hardware and Utility classes and modules deal with Objects not hardware map and Strings
 3. Isolate Config specifics to OpMode
