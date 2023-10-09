@@ -5,8 +5,8 @@
 - **coach**: separate area for coach to post examples to teach the team
 - **modules**: all of the different modules that are on the robot
   - **drive**: all classes and utils related to the drive train
-  - **hardware**
-  - **robot**
+  - **hardware**: classes for extending basic hardware or drivers (ex: ImuEx wrapper)
+  - **robot**: classes for components we create (ex: claw, intake, etc)
 - **opmode**: opmodes (auto and teleop) and configs only
 - **roadrunner**: roadrunner quick start classes
 - **utils**: general utilities that can be used everywhere
